@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TEST</title>
+    </head>
+    <body>
+        <h1>ANKETA</h1>
+        <p>Ostavite utisak o izabranom gradu.</p>
+
+        <form name="forma">
+            <label>Ime i prezime: </label>
+            <input type="text" id="imeiprezime"><span>*</span>
+            <br><br>
+            <label>Email: </label>
+            <input type="text" id="email">
+            <br><br>
+            <label>Grad</label>
+            <select id="grad">
+                <option value=""></option>
+                <option value="Kraljevo">Kraljevo</option>
+                <option value="Beograd">Beograd</option>
+                <option value="Kragujevac">Kragujevac</option>
+                <option value="Nis">Nis</option>
+                <option value="Novi Sad">Novi Sad</option>
+            </select> <span>*</span>
+            <br><br>
+            <label>Ocena(1-5): </label>
+            <input type="text" id="ocena">
+            <br><br>
+            <label>Utisak o gradu: </label><span>*</span>
+            <br>
+            <input type="checkbox" name="utisak" value="moderan">moderan<br>
+            <input type="checkbox" name="utisak" value="puno muzeja">puno muzeja<br>
+            <input type="checkbox" name="utisak" value="dobar nocni zivot">dobar nocni zivot<br>
+            <input type="checkbox" name="utisak" value="dosadan">dosadan<br>
+            <input type="checkbox" name="utisak" value="staromodan">staromodan<br><br>
+            <input type="button" value="Posalji" onclick="Validacija()">
+        </form>
+        <p id="rezultat"></p>
+    </body>
+    <script src="script.js"></script>
+</html>
